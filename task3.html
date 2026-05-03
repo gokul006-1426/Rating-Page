@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session Feedback</title>
+  <link rel="stylesheet" href="task3.css">
+</head>
+<body>
+
+  <button id="themeBtn" class="theme-btn">🌙</button>
+
+  <div class="card">
+    <h2>Session Feedback</h2>
+
+    <form id="feedbackForm">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+
+      <p>Session Rating</p>
+      <div class="stars">
+        <span data-val="1">★</span>
+        <span data-val="2">★</span>
+        <span data-val="3">★</span>
+        <span data-val="4">★</span>
+        <span data-val="5">★</span>
+      </div>
+
+      <textarea id="comments" placeholder="Your comments (min 10 chars)"></textarea>
+
+      <button type="submit" class="submit-btn">Submit Feedback</button>
+    </form>
+
+    <h3 id="average">Average Rating: 0</h3>
+  </div>
+
+  <div id="feedbackList" class="feedbacks"></div>
+
+  <script src="task3.js"></script>
+</body>
+</html>
